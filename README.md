@@ -4,7 +4,7 @@ Plataforma demonstrativa para vender infoprodutos: página de vendas, checkout c
 
 > Projeto de portfólio, em construção. Pagamentos rodam em modo de teste: nenhuma cobrança real é feita.
 
-**Demo:** _(link da Vercel aqui após o deploy)_ · **Health check:** `/api/health`
+**Demo:** https://lancakit.vercel.app · **Health check:** [/api/health](https://lancakit.vercel.app/api/health)
 
 ## O que já funciona e o que vem
 

@@ -1,8 +1,7 @@
 export const site = {
   name: "LançaKit",
   tagline: "Venda infoprodutos com checkout, tracking e um agente de IA que entende suas vendas.",
-  // Preencher após criar o repositório público no GitHub.
-  repoUrl: process.env.NEXT_PUBLIC_REPO_URL ?? "",
+  repoUrl: process.env.NEXT_PUBLIC_REPO_URL ?? "https://github.com/Thiago-b1337/lancakit",
 };
 
 export type RoadmapStatus = "pronto" | "em andamento" | "planejado";
