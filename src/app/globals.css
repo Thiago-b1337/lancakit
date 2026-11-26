@@ -3,6 +3,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* Gráficos (paleta validada da skill dataviz: série 1 azul, grade recessiva) */
+  --series-1: #2a78d6;
+  --grid: #e7e6e2;
+  --text-muted: #6b6a66;
 }
 
 @theme inline {
@@ -16,6 +20,9 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --series-1: #3987e5;
+    --grid: #2a2a28;
+    --text-muted: #a3a29b;
   }
 }
 

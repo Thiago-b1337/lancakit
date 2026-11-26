@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { roadmap, site, type RoadmapStatus } from "@/lib/site";
 
 const pilares = [
@@ -35,10 +36,13 @@ export default function Home() {
         <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">{site.name}</h1>
         <p className="max-w-2xl text-lg leading-8 text-pretty text-zinc-600 dark:text-zinc-400">{site.tagline}</p>
         <div className="flex flex-wrap gap-3 text-sm font-medium">
+          <Link href="/entrar" className="rounded-lg bg-[#2a78d6] px-4 py-2.5 text-white hover:bg-[#1f63b8]">
+            Ver demo do painel
+          </Link>
           {site.repoUrl ? (
             <a
               href={site.repoUrl}
-              className="rounded-lg bg-zinc-900 px-4 py-2.5 text-white hover:bg-zinc-700 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+              className="rounded-lg border border-zinc-300 px-4 py-2.5 hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-900"
             >
               Ver código no GitHub
             </a>
