@@ -1,6 +1,7 @@
 import "server-only";
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
+import { connection } from "next/server";
 import { getSupabaseEnv } from "@/lib/env";
 import type { Database } from "./database.types";
 
@@ -10,9 +11,11 @@ import type { Database } from "./database.types";
  * então toda consulta passa pelo RLS como esse usuário.
  */
 export async function createClient() {
-  // cookies() primeiro: é o que marca o trecho como dinâmico para o build
-  // (sem isso o prerender tentaria validar as variáveis em tempo de build).
+  // cookies() e connection() primeiro: marcam o trecho como dinâmico. Sem isso o prerender
+  // tentaria validar as variáveis em tempo de build, e o Date.now() que o supabase-js usa
+  // para checar a expiração do JWT dispararia erro no render que segue uma Server Action.
   const cookieStore = await cookies();
+  await connection();
   const { NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY } = getSupabaseEnv();
 
   return createServerClient<Database>(NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, {

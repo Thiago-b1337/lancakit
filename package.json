@@ -13,6 +13,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "npm run lint && npm run typecheck && npm run test && npm run format:check",
+    "setup:env": "node scripts/setup-env.mjs",
     "db:push": "node --env-file-if-exists=.env.local scripts/db.mjs push",
     "db:types": "node --env-file-if-exists=.env.local scripts/db.mjs types && prettier --write src/lib/supabase/database.types.ts"
   },

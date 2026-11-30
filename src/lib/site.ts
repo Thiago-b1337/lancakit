@@ -17,7 +17,7 @@ export const roadmap: { fase: string; titulo: string; itens: string[]; status: R
     fase: "2",
     titulo: "Banco e login",
     itens: ["Postgres (Supabase)", "RLS por vendedor", "Modo demo para avaliadores"],
-    status: "em andamento",
+    status: "pronto",
   },
   {
     fase: "3",
