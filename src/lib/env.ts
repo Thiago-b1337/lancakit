@@ -27,7 +27,7 @@ export function getSupabaseEnv(
   return parsed.data;
 }
 
-const PRODUCTION_URL = "https://lancakit.vercel.app";
+const PRODUCTION_URL = "https://funilize.vercel.app";
 
 /**
  * URL pública do app, usada em links enviados por e-mail.

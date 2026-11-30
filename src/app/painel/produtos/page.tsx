@@ -4,7 +4,7 @@ import { formatBRL } from "@/lib/dashboard";
 import { getProducts } from "@/lib/data";
 import { ProductForm } from "./product-form";
 
-export const metadata: Metadata = { title: "Produtos · LançaKit" };
+export const metadata: Metadata = { title: "Produtos · Funilize" };
 
 async function ProductList() {
   const products = await getProducts();

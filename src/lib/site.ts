@@ -1,7 +1,7 @@
 export const site = {
-  name: "LançaKit",
+  name: "Funilize",
   tagline: "Venda infoprodutos com checkout, tracking e um agente de IA que entende suas vendas.",
-  repoUrl: process.env.NEXT_PUBLIC_REPO_URL ?? "https://github.com/Thiago-b1337/lancakit",
+  repoUrl: process.env.NEXT_PUBLIC_REPO_URL ?? "https://github.com/Thiago-b1337/funilize",
 };
 
 export type RoadmapStatus = "pronto" | "em andamento" | "planejado";

@@ -5,7 +5,7 @@ import { getDashboard } from "@/lib/data";
 import { maskEmail } from "@/lib/products";
 import { RevenueChart } from "./revenue-chart";
 
-export const metadata: Metadata = { title: "Painel · LançaKit" };
+export const metadata: Metadata = { title: "Painel · Funilize" };
 
 const STATUS_LABEL = { paid: "Pago", pending: "Pendente", refunded: "Reembolsado", failed: "Falhou" } as const;
 

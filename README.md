@@ -1,10 +1,10 @@
-# LançaKit
+# Funilize
 
 Plataforma demonstrativa para vender infoprodutos: página de vendas, checkout com Stripe e Pix, webhook que libera o acesso, tracking de funil e um agente de IA que responde perguntas sobre as vendas.
 
 > Projeto de portfólio, em construção. Pagamentos rodam em modo de teste: nenhuma cobrança real é feita.
 
-**Demo:** https://lancakit.vercel.app · **Painel:** [Entrar como avaliador](https://lancakit.vercel.app/entrar) (sem cadastro) · **Health check:** [/api/health](https://lancakit.vercel.app/api/health)
+**Demo:** https://funilize.vercel.app · **Painel:** [Entrar como avaliador](https://funilize.vercel.app/entrar) (sem cadastro) · **Health check:** [/api/health](https://funilize.vercel.app/api/health)
 
 ## O que já funciona e o que vem
 

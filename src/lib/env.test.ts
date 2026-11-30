@@ -30,7 +30,7 @@ describe("getSiteUrl", () => {
   });
 
   it("usa o domínio de produção na Vercel e localhost fora dela", () => {
-    expect(getSiteUrl({ VERCEL_ENV: "production" })).toBe("https://lancakit.vercel.app");
+    expect(getSiteUrl({ VERCEL_ENV: "production" })).toBe("https://funilize.vercel.app");
     expect(getSiteUrl({})).toBe("http://localhost:3000");
   });
 

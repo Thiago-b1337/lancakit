@@ -7,7 +7,7 @@ describe("getHealth", () => {
   it("retorna status ok com timestamp ISO", () => {
     const health = getHealth({ env: {}, now });
     expect(health.status).toBe("ok");
-    expect(health.service).toBe("lancakit");
+    expect(health.service).toBe("funilize");
     expect(health.timestamp).toBe("2026-01-01T12:00:00.000Z");
   });
 

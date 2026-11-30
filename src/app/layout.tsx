@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LançaKit · checkout, tracking e IA para infoprodutos",
+  title: "Funilize · checkout, tracking e IA para infoprodutos",
   description:
     "Projeto demonstrativo: web app com pagamentos, webhooks, tracking e agente de IA, construído com Claude Code.",
 };

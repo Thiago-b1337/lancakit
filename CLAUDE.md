@@ -1,4 +1,4 @@
-# LançaKit
+# Funilize
 
 Plataforma demonstrativa para vender infoprodutos: página de vendas, checkout (Stripe/Pix), webhook que libera acesso, tracking de funil e um agente de IA que responde perguntas sobre as vendas.
 
